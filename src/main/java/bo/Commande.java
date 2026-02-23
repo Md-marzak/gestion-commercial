@@ -22,6 +22,8 @@ private int idcmd;
 
 private Date datecmd;
 
+private String statut = "EN_COURS";
+
 @Transient
 private float total;
 
@@ -57,6 +59,13 @@ public Commande(int idcmd, Date datecmd, Client client) {
 	this.client = client;
 }
 
+public String getStatut() {
+    return statut;
+}
+
+public void setStatut(String statut) {
+    this.statut = statut;
+}
 
 
 

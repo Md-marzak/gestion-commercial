@@ -107,7 +107,7 @@ public class Form_Commande extends JFrame {
 			
 		});
 		setTitle("Gestion de Commandes");
-		setBounds(100, 100, 764, 724);
+		setBounds(100, 100, 764, 650);
 		contentPane = new JPanel();
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 
@@ -290,7 +290,7 @@ public class Form_Commande extends JFrame {
 		textField_7.setColumns(10);
 		
 		JScrollPane scrollPane = new JScrollPane();
-		scrollPane.setBounds(40, 409, 670, 200);
+		scrollPane.setBounds(40, 339, 670, 200);
 		contentPane.add(scrollPane);
 		
 		table_1 = new JTable();
@@ -305,14 +305,14 @@ public class Form_Commande extends JFrame {
 		scrollPane.setViewportView(table_1);
 		
 		JLabel lblNewLabel_10 = new JLabel("Total Commande");
-		lblNewLabel_10.setBounds(507, 619, 95, 13);
+		lblNewLabel_10.setBounds(507, 539, 95, 13);
 		contentPane.add(lblNewLabel_10);
 		
 		textField_8 = new JTextField();
 		textField_8.setForeground(new Color(0, 0, 255));
 		textField_8.setFont(new Font("Tahoma", Font.BOLD, 14));
 		textField_8.setEditable(false);
-		textField_8.setBounds(617, 619, 96, 19);
+		textField_8.setBounds(617, 539, 96, 19);
 		contentPane.add(textField_8);
 		textField_8.setColumns(10);
 		
@@ -358,7 +358,7 @@ public class Form_Commande extends JFrame {
 
 			}
 		});
-		btnNewButton_2.setBounds(605, 656, 105, 21);
+		btnNewButton_2.setBounds(605, 556, 105, 21);
 		contentPane.add(btnNewButton_2);
 		  MaskFormatter mask = null;
 	        try {
